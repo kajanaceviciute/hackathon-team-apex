@@ -4,7 +4,7 @@
 Hackathon app · MNG304 Topic 10 · area: Working across cultures
 
 ## Who it is for
-Employees working for corperate, international companies 
+teams of three to six people from different cultural backrounds who use a group chat regularly and need to make important decisions.
 
 ## The problem
 We turn any manager's feedback, however blunt or polite, into a clear, actionable task by decoding it, scoring it with SMART, and drafting the right follow-up question.
